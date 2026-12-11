@@ -1,0 +1,611 @@
+{
+  "generated_at": "2026-12-11T02:25:40Z",
+  "dataset": {
+    "name": "aliyzd95/common_voice_26_0_fa",
+    "revision": "842a58201a36b4618d9e1ed42f2ed88af59e57f3",
+    "split": "test",
+    "offset": 0,
+    "samples": 20,
+    "license": "CC0-1.0",
+    "source": "Mozilla Common Voice 26.0, community-prepared validated subset"
+  },
+  "settings": {
+    "language": "fa",
+    "device": "cpu",
+    "compute_type": "int8",
+    "cpu_threads": 3,
+    "beam_size": 5,
+    "vad_filter": true,
+    "normalization": "Post-processor + Unicode casefold; punctuation and ZWNJ removed"
+  },
+  "hardware": {
+    "os": "Darwin 23.6.0",
+    "machine": "x86_64",
+    "processor": "Intel(R) Core(TM) i5-5257U CPU @ 2.70GHz",
+    "cpu_count": 4,
+    "ram_gb": 8.0
+  },
+  "software": {
+    "python": "3.11.18",
+    "platform": "macOS-14.7.7-x86_64-i386-64bit"
+  },
+  "model_cache": "/Users/hoseinfordev/Developer/PersianSubtitlesCreator/benchmarks/.cache/models",
+  "models": [
+    {
+      "model": "tiny",
+      "load_seconds": 3.81,
+      "audio_seconds": 86.928,
+      "inference_seconds": 162.019,
+      "real_time_factor": 1.8638333219218932,
+      "word_errors": 162,
+      "reference_words": 144,
+      "wer": 1.125,
+      "samples": [
+        {
+          "path": "common_voice_fa_19254679.mp3",
+          "duration": 5.784,
+          "reference": "خدا ازشون نگذره پوست مونده و استخون ازش.اب شده بچم",
+          "prediction": "خود از هم نایزره پوس من دوستحون از هم آمشاده بتشا",
+          "word_errors": 11,
+          "reference_words": 11,
+          "wer": 1.0
+        },
+        {
+          "path": "common_voice_fa_18619855.mp3",
+          "duration": 3.216,
+          "reference": "می خواد استفاده کنه ؟",
+          "prediction": "ميخو تستفر دفونه",
+          "word_errors": 3,
+          "reference_words": 3,
+          "wer": 1.0
+        },
+        {
+          "path": "common_voice_fa_18619822.mp3",
+          "duration": 8.208,
+          "reference": "وظیفت چیه؟ خوردن و خوابیدن؟ این جلف بازیا رو بزار کنار به فکر یه لقمه نون باش.",
+          "prediction": "و جوز او ازی فرم چیه کچی پر کוא׈ری زیاد پر کس سکل کونی رائیت ایت سکلی داد کڑر ازیاد پر کس سکلی داد کڑرم بل کروید زیاد که که حیمیدها که رائیت",
+          "word_errors": 33,
+          "reference_words": 17,
+          "wer": 1.9411764705882353
+        },
+        {
+          "path": "common_voice_fa_18619852.mp3",
+          "duration": 4.224,
+          "reference": "من باید باهات حرف بزنم",
+          "prediction": "مام بید بو تارش بیزانا",
+          "word_errors": 5,
+          "reference_words": 5,
+          "wer": 1.0
+        },
+        {
+          "path": "common_voice_fa_19248297.mp3",
+          "duration": 3.624,
+          "reference": "من همه جا دنبالت گشتم",
+          "prediction": "مانا هم مجو دون بل از گیشتیم",
+          "word_errors": 7,
+          "reference_words": 5,
+          "wer": 1.4
+        },
+        {
+          "path": "common_voice_fa_19245184.mp3",
+          "duration": 3.984,
+          "reference": "این اولین قدم برای تغییر خودم",
+          "prediction": "این آبالین قدام بارکتا رکھا رکھا رکھا رکھا رکھا",
+          "word_errors": 5,
+          "reference_words": 6,
+          "wer": 0.8333333333333334
+        },
+        {
+          "path": "common_voice_fa_19248286.mp3",
+          "duration": 5.664,
+          "reference": "با خنده ای ترسناک چرا وحشت کردین؟ چرا تهمت می زنی؟",
+          "prediction": "با خندیت وارس نا چرو وا شاد حیاردیم، چرو تو هماد میزانیم",
+          "word_errors": 11,
+          "reference_words": 10,
+          "wer": 1.1
+        },
+        {
+          "path": "common_voice_fa_18611065.mp3",
+          "duration": 3.624,
+          "reference": "شبیه عطسه بود یا بهتر؟",
+          "prediction": "شبیه ات سبود یا بیثار",
+          "word_errors": 3,
+          "reference_words": 5,
+          "wer": 0.6
+        },
+        {
+          "path": "common_voice_fa_18611090.mp3",
+          "duration": 3.384,
+          "reference": "و من تنها قربانی نبودم",
+          "prediction": "ومانتا دو گور بانی نعوده",
+          "word_errors": 5,
+          "reference_words": 5,
+          "wer": 1.0
+        },
+        {
+          "path": "common_voice_fa_18611051.mp3",
+          "duration": 3.864,
+          "reference": "\" که روش نوشته \" ر . گ",
+          "prediction": "که روش نبشت رئی گی",
+          "word_errors": 3,
+          "reference_words": 5,
+          "wer": 0.6
+        },
+        {
+          "path": "common_voice_fa_18611053.mp3",
+          "duration": 4.176,
+          "reference": "الیاس وایستا، انقد وول نخور",
+          "prediction": "ایلیاس ویستا ارد بولاخر",
+          "word_errors": 5,
+          "reference_words": 5,
+          "wer": 1.0
+        },
+        {
+          "path": "common_voice_fa_18611088.mp3",
+          "duration": 5.064,
+          "reference": "امروز کلی گریه کردم چون نمیخام بابام و مامانم پیربشن",
+          "prediction": "ایروز کلیگی ریچیارم چندیمی خم بغوم آم آم آم آم آم آم پیر ویشان",
+          "word_errors": 10,
+          "reference_words": 10,
+          "wer": 1.0
+        },
+        {
+          "path": "common_voice_fa_32277081.mp3",
+          "duration": 4.356,
+          "reference": "احساس میکردم که سرماخوردگی مرا از پای انداخته است.",
+          "prediction": "اک سار مخور دی مراز پایند اخ درست",
+          "word_errors": 9,
+          "reference_words": 9,
+          "wer": 1.0
+        },
+        {
+          "path": "common_voice_fa_32277045.mp3",
+          "duration": 4.86,
+          "reference": "چون آدم آزادهای است با افراطیون آبش در یک جوی نمیرود.",
+          "prediction": "چر آدم آزادی یاس پو افروتی نو بشتر لیک چیوی میرامت",
+          "word_errors": 10,
+          "reference_words": 11,
+          "wer": 0.9090909090909091
+        },
+        {
+          "path": "common_voice_fa_32277044.mp3",
+          "duration": 2.376,
+          "reference": "تشت رختشویی",
+          "prediction": "تشتر اختشیم",
+          "word_errors": 2,
+          "reference_words": 2,
+          "wer": 1.0
+        },
+        {
+          "path": "common_voice_fa_32277046.mp3",
+          "duration": 4.788,
+          "reference": "برای استفاده از نرمافزارهای آزاد به جای برنامههای انحصاری",
+          "prediction": "براریست افتاز نرم افصر هیو از اد بیجی بر رما ہی این حصالی",
+          "word_errors": 12,
+          "reference_words": 9,
+          "wer": 1.3333333333333333
+        },
+        {
+          "path": "common_voice_fa_32277105.mp3",
+          "duration": 2.916,
+          "reference": "آغاز قرن حاضر",
+          "prediction": "مسانهز زر",
+          "word_errors": 3,
+          "reference_words": 3,
+          "wer": 1.0
+        },
+        {
+          "path": "common_voice_fa_32277078.mp3",
+          "duration": 3.6,
+          "reference": "از ایرج خواستم که برود و او موافقت کرد.",
+          "prediction": "ازیلاش خاص نم کبرا بدون موفرات که",
+          "word_errors": 9,
+          "reference_words": 9,
+          "wer": 1.0
+        },
+        {
+          "path": "common_voice_fa_32277042.mp3",
+          "duration": 5.976,
+          "reference": "ایمان واقعی از بروز تمام شک و تردیدها جلوگیری میکند.",
+          "prediction": "این مرون بایی از برونز اتا بمشر کتیر تیتا جونه دیزین اتا نک",
+          "word_errors": 12,
+          "reference_words": 10,
+          "wer": 1.2
+        },
+        {
+          "path": "common_voice_fa_32277091.mp3",
+          "duration": 3.24,
+          "reference": "سالم، قادر به کار",
+          "prediction": "سالیم آدیر بکار",
+          "word_errors": 4,
+          "reference_words": 4,
+          "wer": 1.0
+        }
+      ]
+    },
+    {
+      "model": "base",
+      "load_seconds": 139.958,
+      "audio_seconds": 86.928,
+      "inference_seconds": 90.562,
+      "real_time_factor": 1.0418002012355443,
+      "word_errors": 141,
+      "reference_words": 144,
+      "wer": 0.9791666666666666,
+      "samples": [
+        {
+          "path": "common_voice_fa_19254679.mp3",
+          "duration": 5.784,
+          "reference": "خدا ازشون نگذره پوست مونده و استخون ازش.اب شده بچم",
+          "prediction": "خوده از اشن نیزره پوز من دو از سخونه از اش آب شده بچه",
+          "word_errors": 13,
+          "reference_words": 11,
+          "wer": 1.1818181818181819
+        },
+        {
+          "path": "common_voice_fa_18619855.mp3",
+          "duration": 3.216,
+          "reference": "می خواد استفاده کنه ؟",
+          "prediction": "مي خوطه سدفا دفونه",
+          "word_errors": 3,
+          "reference_words": 3,
+          "wer": 1.0
+        },
+        {
+          "path": "common_voice_fa_18619822.mp3",
+          "duration": 8.208,
+          "reference": "وظیفت چیه؟ خوردن و خوابیدن؟ این جلف بازیا رو بزار کنار به فکر یه لقمه نون باش.",
+          "prediction": "ویزی فتشی ایک خوطن خویدن انجل پوزیار پزن که نار به فیفیل دقمانون ماش",
+          "word_errors": 16,
+          "reference_words": 17,
+          "wer": 0.9411764705882353
+        },
+        {
+          "path": "common_voice_fa_18619852.mp3",
+          "duration": 4.224,
+          "reference": "من باید باهات حرف بزنم",
+          "prediction": "مان بایت بایت حالش بزانا",
+          "word_errors": 5,
+          "reference_words": 5,
+          "wer": 1.0
+        },
+        {
+          "path": "common_voice_fa_19248297.mp3",
+          "duration": 3.624,
+          "reference": "من همه جا دنبالت گشتم",
+          "prediction": "منه هم می جو دوم بلت گیشتن",
+          "word_errors": 6,
+          "reference_words": 5,
+          "wer": 1.2
+        },
+        {
+          "path": "common_voice_fa_19245184.mp3",
+          "duration": 3.984,
+          "reference": "این اولین قدم برای تغییر خودم",
+          "prediction": "این آبا لین قدام باریت آغیر خوضم",
+          "word_errors": 6,
+          "reference_words": 6,
+          "wer": 1.0
+        },
+        {
+          "path": "common_voice_fa_19248286.mp3",
+          "duration": 5.664,
+          "reference": "با خنده ای ترسناک چرا وحشت کردین؟ چرا تهمت می زنی؟",
+          "prediction": "با خندید ہرصنک شرو و حشاد حیاردین. چروت وهماد میزنین.",
+          "word_errors": 9,
+          "reference_words": 10,
+          "wer": 0.9
+        },
+        {
+          "path": "common_voice_fa_18611065.mp3",
+          "duration": 3.624,
+          "reference": "شبیه عطسه بود یا بهتر؟",
+          "prediction": "شاوی ها ات سبود یا بہتار",
+          "word_errors": 4,
+          "reference_words": 5,
+          "wer": 0.8
+        },
+        {
+          "path": "common_voice_fa_18611090.mp3",
+          "duration": 3.384,
+          "reference": "و من تنها قربانی نبودم",
+          "prediction": "ومن تر حقور بانی نا وطا",
+          "word_errors": 5,
+          "reference_words": 5,
+          "wer": 1.0
+        },
+        {
+          "path": "common_voice_fa_18611051.mp3",
+          "duration": 3.864,
+          "reference": "\" که روش نوشته \" ر . گ",
+          "prediction": "كروش نوشت ری گئی",
+          "word_errors": 5,
+          "reference_words": 5,
+          "wer": 1.0
+        },
+        {
+          "path": "common_voice_fa_18611053.mp3",
+          "duration": 4.176,
+          "reference": "الیاس وایستا، انقد وول نخور",
+          "prediction": "الیاس وستا ارد بول اخور",
+          "word_errors": 4,
+          "reference_words": 5,
+          "wer": 0.8
+        },
+        {
+          "path": "common_voice_fa_18611088.mp3",
+          "duration": 5.064,
+          "reference": "امروز کلی گریه کردم چون نمیخام بابام و مامانم پیربشن",
+          "prediction": "ایم روز کولی گیگی کارنم چنیمی خم با با موانم پیر ویشان",
+          "word_errors": 12,
+          "reference_words": 10,
+          "wer": 1.2
+        },
+        {
+          "path": "common_voice_fa_32277081.mp3",
+          "duration": 4.356,
+          "reference": "احساس میکردم که سرماخوردگی مرا از پای انداخته است.",
+          "prediction": "افساس میخالن که سرم خوردیم را سپایند اخدست",
+          "word_errors": 8,
+          "reference_words": 9,
+          "wer": 0.8888888888888888
+        },
+        {
+          "path": "common_voice_fa_32277045.mp3",
+          "duration": 4.86,
+          "reference": "چون آدم آزادهای است با افراطیون آبش در یک جوی نمیرود.",
+          "prediction": "چون آدم آزاده یاسپو افروطیون آباشتا بیک جوینی میرمت",
+          "word_errors": 9,
+          "reference_words": 11,
+          "wer": 0.8181818181818182
+        },
+        {
+          "path": "common_voice_fa_32277044.mp3",
+          "duration": 2.376,
+          "reference": "تشت رختشویی",
+          "prediction": "تشد رخد شویم",
+          "word_errors": 3,
+          "reference_words": 2,
+          "wer": 1.5
+        },
+        {
+          "path": "common_voice_fa_32277046.mp3",
+          "duration": 4.788,
+          "reference": "برای استفاده از نرمافزارهای آزاد به جای برنامههای انحصاری",
+          "prediction": "برایست فدست نرم افصرحی عزاد بی جی بیرنمهای انه سوی",
+          "word_errors": 10,
+          "reference_words": 9,
+          "wer": 1.1111111111111112
+        },
+        {
+          "path": "common_voice_fa_32277105.mp3",
+          "duration": 2.916,
+          "reference": "آغاز قرن حاضر",
+          "prediction": "احوز ده بین حوزر",
+          "word_errors": 4,
+          "reference_words": 3,
+          "wer": 1.3333333333333333
+        },
+        {
+          "path": "common_voice_fa_32277078.mp3",
+          "duration": 3.6,
+          "reference": "از ایرج خواستم که برود و او موافقت کرد.",
+          "prediction": "ازیلاش خستم که برابا دو موافقات که",
+          "word_errors": 8,
+          "reference_words": 9,
+          "wer": 0.8888888888888888
+        },
+        {
+          "path": "common_voice_fa_32277042.mp3",
+          "duration": 5.976,
+          "reference": "ایمان واقعی از بروز تمام شک و تردیدها جلوگیری میکند.",
+          "prediction": "ایمانا وولای از بروز اتمامش شکو تیارتی تجومی تجومی کونه",
+          "word_errors": 8,
+          "reference_words": 10,
+          "wer": 0.8
+        },
+        {
+          "path": "common_voice_fa_32277091.mp3",
+          "duration": 3.24,
+          "reference": "سالم، قادر به کار",
+          "prediction": "سالم آدر بکار",
+          "word_errors": 3,
+          "reference_words": 4,
+          "wer": 0.75
+        }
+      ]
+    },
+    {
+      "model": "small",
+      "load_seconds": 423.133,
+      "audio_seconds": 86.928,
+      "inference_seconds": 226.139,
+      "real_time_factor": 2.6014549831120806,
+      "word_errors": 98,
+      "reference_words": 144,
+      "wer": 0.6805555555555556,
+      "samples": [
+        {
+          "path": "common_voice_fa_19254679.mp3",
+          "duration": 5.784,
+          "reference": "خدا ازشون نگذره پوست مونده و استخون ازش.اب شده بچم",
+          "prediction": "خدا از اشم نایزر پوس مونده و استخون از اشم عب شده بچه",
+          "word_errors": 8,
+          "reference_words": 11,
+          "wer": 0.7272727272727273
+        },
+        {
+          "path": "common_voice_fa_18619855.mp3",
+          "duration": 3.216,
+          "reference": "می خواد استفاده کنه ؟",
+          "prediction": "میخود استفاده فانه",
+          "word_errors": 2,
+          "reference_words": 3,
+          "wer": 0.6666666666666666
+        },
+        {
+          "path": "common_voice_fa_18619822.mp3",
+          "duration": 8.208,
+          "reference": "وظیفت چیه؟ خوردن و خوابیدن؟ این جلف بازیا رو بزار کنار به فکر یه لقمه نون باش.",
+          "prediction": "وضیفت چی های خودن خوابیدن این جلت بازیار بزار کنار به فکره لقما نون باش",
+          "word_errors": 10,
+          "reference_words": 17,
+          "wer": 0.5882352941176471
+        },
+        {
+          "path": "common_voice_fa_18619852.mp3",
+          "duration": 4.224,
+          "reference": "من باید باهات حرف بزنم",
+          "prediction": "من باید باها تارس بجانا.",
+          "word_errors": 3,
+          "reference_words": 5,
+          "wer": 0.6
+        },
+        {
+          "path": "common_voice_fa_19248297.mp3",
+          "duration": 3.624,
+          "reference": "من همه جا دنبالت گشتم",
+          "prediction": "مانو همه جا دون بلد کشتن",
+          "word_errors": 4,
+          "reference_words": 5,
+          "wer": 0.8
+        },
+        {
+          "path": "common_voice_fa_19245184.mp3",
+          "duration": 3.984,
+          "reference": "این اولین قدم برای تغییر خودم",
+          "prediction": "این اولین غدم برای تغیر خودم",
+          "word_errors": 2,
+          "reference_words": 6,
+          "wer": 0.3333333333333333
+        },
+        {
+          "path": "common_voice_fa_19248286.mp3",
+          "duration": 5.664,
+          "reference": "با خنده ای ترسناک چرا وحشت کردین؟ چرا تهمت می زنی؟",
+          "prediction": "با خنده اید هر سنگ چرا وحشد کردین چرا توه مد میزنین",
+          "word_errors": 7,
+          "reference_words": 10,
+          "wer": 0.7
+        },
+        {
+          "path": "common_voice_fa_18611065.mp3",
+          "duration": 3.624,
+          "reference": "شبیه عطسه بود یا بهتر؟",
+          "prediction": "شویه ها عتصد بود یا بیتار",
+          "word_errors": 3,
+          "reference_words": 5,
+          "wer": 0.6
+        },
+        {
+          "path": "common_voice_fa_18611090.mp3",
+          "duration": 3.384,
+          "reference": "و من تنها قربانی نبودم",
+          "prediction": "و من تر ها گوربانی نا بودا",
+          "word_errors": 4,
+          "reference_words": 5,
+          "wer": 0.8
+        },
+        {
+          "path": "common_voice_fa_18611051.mp3",
+          "duration": 3.864,
+          "reference": "\" که روش نوشته \" ر . گ",
+          "prediction": "کروش نبشت ریگی",
+          "word_errors": 5,
+          "reference_words": 5,
+          "wer": 1.0
+        },
+        {
+          "path": "common_voice_fa_18611053.mp3",
+          "duration": 4.176,
+          "reference": "الیاس وایستا، انقد وول نخور",
+          "prediction": "ایلیاس، وایستا، ارد بول نخور",
+          "word_errors": 3,
+          "reference_words": 5,
+          "wer": 0.6
+        },
+        {
+          "path": "common_voice_fa_18611088.mp3",
+          "duration": 5.064,
+          "reference": "امروز کلی گریه کردم چون نمیخام بابام و مامانم پیربشن",
+          "prediction": "این روز کولی گره کردم چون نمیخم با با مامانم پیر بشن",
+          "word_errors": 9,
+          "reference_words": 10,
+          "wer": 0.9
+        },
+        {
+          "path": "common_voice_fa_32277081.mp3",
+          "duration": 4.356,
+          "reference": "احساس میکردم که سرماخوردگی مرا از پای انداخته است.",
+          "prediction": "اخساس می چهرم که سرمو خوردیگی مراه از پای انداخت است.",
+          "word_errors": 6,
+          "reference_words": 9,
+          "wer": 0.6666666666666666
+        },
+        {
+          "path": "common_voice_fa_32277045.mp3",
+          "duration": 4.86,
+          "reference": "چون آدم آزادهای است با افراطیون آبش در یک جوی نمیرود.",
+          "prediction": "چون آدم آزادهی از پای فراطیون آبشتر بیک جوینی میرمت.",
+          "word_errors": 9,
+          "reference_words": 11,
+          "wer": 0.8181818181818182
+        },
+        {
+          "path": "common_voice_fa_32277044.mp3",
+          "duration": 2.376,
+          "reference": "تشت رختشویی",
+          "prediction": "تشت رخص شویم",
+          "word_errors": 2,
+          "reference_words": 2,
+          "wer": 1.0
+        },
+        {
+          "path": "common_voice_fa_32277046.mp3",
+          "duration": 4.788,
+          "reference": "برای استفاده از نرمافزارهای آزاد به جای برنامههای انحصاری",
+          "prediction": "برا استفاده از نرم افسارهای آزاد بجای برنامههای انهساری.",
+          "word_errors": 6,
+          "reference_words": 9,
+          "wer": 0.6666666666666666
+        },
+        {
+          "path": "common_voice_fa_32277105.mp3",
+          "duration": 2.916,
+          "reference": "آغاز قرن حاضر",
+          "prediction": "اگه زقان حاضر",
+          "word_errors": 2,
+          "reference_words": 3,
+          "wer": 0.6666666666666666
+        },
+        {
+          "path": "common_voice_fa_32277078.mp3",
+          "duration": 3.6,
+          "reference": "از ایرج خواستم که برود و او موافقت کرد.",
+          "prediction": "از ایلاش خواستم که برابد به اومو وافقت کرد.",
+          "word_errors": 5,
+          "reference_words": 9,
+          "wer": 0.5555555555555556
+        },
+        {
+          "path": "common_voice_fa_32277042.mp3",
+          "duration": 5.976,
+          "reference": "ایمان واقعی از بروز تمام شک و تردیدها جلوگیری میکند.",
+          "prediction": "ایمانا واقعی از بروز تمام شک و ترطی تا جولو دیده می کاند.",
+          "word_errors": 6,
+          "reference_words": 10,
+          "wer": 0.6
+        },
+        {
+          "path": "common_voice_fa_32277091.mp3",
+          "duration": 3.24,
+          "reference": "سالم، قادر به کار",
+          "prediction": "سالم بادر و کار",
+          "word_errors": 2,
+          "reference_words": 4,
+          "wer": 0.5
+        }
+      ]
+    }
+  ]
+}
