@@ -13,8 +13,6 @@
   <img alt="بدون تلمتری" src="https://img.shields.io/badge/telemetry-none-8D8AFF?style=flat-square">
 </p>
 
-<div dir="rtl">
-
 <p align="center">
   <strong>ویدیو و صدا را روی کامپیوتر خودتان به زیرنویس و متن فارسی تمیز تبدیل کنید.</strong><br>
   <a href="README.md">English</a> · <a href="docs/DESIGN.md">یادداشت طراحی</a> · <a href="benchmarks/README.md">بنچمارک</a> · <a href="assets/brand/BRAND.md">کیت برند</a>
@@ -374,4 +372,3 @@ assets/brand/                    لوگو، wordmark، هدر و دارایی‌
   <sub>ساخته‌شده برای فارسی — طراحی‌شده برای ماندن روی کامپیوتر شما.</sub>
 </p>
 
-</div>
