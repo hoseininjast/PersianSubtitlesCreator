@@ -1,11 +1,11 @@
 # Design Note: v1 Transcription Stack
 
-Status: **proposed — waiting for maintainer approval**
+Status: **accepted — implemented in v1**
 
 ## Decision summary
 
-Recommendation: **keep the proposed Python core + CLI stack using
-`faster-whisper`, with a Vue 3 + TypeScript editor served by FastAPI.**
+Decision: **ship a Python core + CLI using `faster-whisper`, with a Vue 3 +
+TypeScript editor served by FastAPI.**
 
 The runtime choice should not be presented as a Persian accuracy claim.
 All three candidates can run the same OpenAI Whisper model family, so the
@@ -106,11 +106,13 @@ FFmpeg audio normalization ──► faster-whisper worker process
 | Model download is painful on poor connections. | Show cache location, support a manual model folder, and provide checksum/instructions instead of silently retrying downloads. |
 | Browser editor exposes a local service. | Bind to `127.0.0.1`, validate origins, require a per-run token if needed, and never expose the API publicly by default. |
 
-## Approval requested
+## Decision and next steps
 
-Approve option **(a)**, or request changes to the backend, packaging, model
-defaults, or Windows strategy. After approval, implementation can begin without
-repeating this evaluation.
+Option **(a)** was approved and is the v1 implementation. The measured
+benchmark results live in [`benchmarks/`](../benchmarks/README.md). The next
+backend decision point is optional: a `whisper.cpp` adapter for very old CPUs
+or a Tauri desktop wrapper. Neither should change the core library, the export
+format, or the post-processing contract.
 
 ## References
 
