@@ -1,0 +1,26 @@
+.DS_Store
+.preview*/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+dist/
+build/
+*.egg-info/
+
+# Node
+node_modules/
+frontend/dist/
+
+# Local data and generated media
+models/
+uploads/
+output/
+*.psub
+
+# IDE
+.idea/
+.vscode/
