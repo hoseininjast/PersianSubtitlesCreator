@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Demo GIF placeholder</title>
+  <desc id="desc">A branded placeholder for the future Persian Subtitles Creator demo walkthrough.</desc>
+  <defs>
+    <linearGradient id="bg" x1="50" y1="0" x2="1160" y2="690" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#10263A"/>
+      <stop offset="0.55" stop-color="#081521"/>
+      <stop offset="1" stop-color="#06101A"/>
+    </linearGradient>
+    <linearGradient id="card" x1="282" y1="202" x2="918" y2="518" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#19354A"/>
+      <stop offset="1" stop-color="#0D2132"/>
+    </linearGradient>
+    <linearGradient id="play" x1="546" y1="292" x2="626" y2="378" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFD36E"/>
+      <stop offset="1" stop-color="#F0A72F"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1000 80) rotate(130) scale(370 280)">
+      <stop stop-color="#38D6C4" stop-opacity="0.15"/>
+      <stop offset="1" stop-color="#38D6C4" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" stroke="#FFFFFF" stroke-opacity="0.025"/>
+    </pattern>
+    <filter id="shadow" x="232" y="155" width="736" height="422" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="20" stdDeviation="24" flood-color="#000000" flood-opacity="0.32"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="1200" height="675" fill="url(#grid)"/>
+  <rect width="1200" height="675" fill="url(#glow)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="673.5" rx="24" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1.5"/>
+
+  <rect x="68" y="55" width="52" height="52" rx="15" fill="#12293D" stroke="#FFFFFF" stroke-opacity="0.1"/>
+  <path d="M83 69H106C112 69 116 73 116 79V94C116 100 112 104 106 104H97L89 111L91 104H83C77 104 73 100 73 94V79C73 73 77 69 83 69Z" fill="#1B3A51"/>
+  <path d="M83 80L90 84L83 88V80Z" fill="#F5B544"/>
+  <rect x="94" y="80" width="15" height="3" rx="1.5" fill="#F7FAFC"/>
+  <rect x="94" y="87" width="11" height="3" rx="1.5" fill="#38D6C4"/>
+  <rect x="94" y="94" width="14" height="3" rx="1.5" fill="#F7FAFC" opacity="0.5"/>
+  <text x="138" y="78" fill="#F7FAFC" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="15" font-weight="700" letter-spacing="2.2">PERSIAN SUBTITLES CREATOR</text>
+  <text x="138" y="99" fill="#7890A5" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="9" font-weight="600" letter-spacing="2">LOCAL-FIRST · OPEN SOURCE · MIT</text>
+
+  <rect x="956" y="62" width="176" height="36" rx="18" fill="#38D6C4" fill-opacity="0.08" stroke="#38D6C4" stroke-opacity="0.22"/>
+  <circle cx="978" cy="80" r="4" fill="#38D6C4"/>
+  <text x="994" y="85" fill="#7BE8DC" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="10" font-weight="700" letter-spacing="1.3">DEMO PLACEHOLDER</text>
+
+  <text x="600" y="148" fill="#F7FAFC" text-anchor="middle" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="44" font-weight="700" letter-spacing="-1.4">The 45-second product walkthrough</text>
+  <text x="600" y="180" fill="#8399AC" text-anchor="middle" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="15">Upload → choose a model → transcribe → fix cues → export.</text>
+
+  <g filter="url(#shadow)">
+    <rect x="250" y="202" width="700" height="330" rx="26" fill="url(#card)" stroke="#FFFFFF" stroke-opacity="0.1"/>
+  </g>
+  <rect x="272" y="224" width="656" height="188" rx="18" fill="#0C2031" stroke="#FFFFFF" stroke-opacity="0.06"/>
+  <path d="M272 356L378 306L474 344L580 276L712 327L928 279V394C928 404 920 412 910 412H290C280 412 272 404 272 394V356Z" fill="#091724" opacity="0.55"/>
+  <path d="M272 373C345 344 405 389 480 351C555 313 626 351 716 319L928 363V394C928 404 920 412 910 412H290C280 412 272 404 272 394V373Z" fill="#38D6C4" opacity="0.07"/>
+  <circle cx="600" cy="317" r="45" fill="url(#play)"/>
+  <path d="M587 297L616 317L587 337V297Z" fill="#07111D" opacity="0.64"/>
+  <g direction="rtl" unicode-bidi="plaintext">
+    <text x="906" y="449" fill="#F7FAFC" text-anchor="end" font-family="Vazirmatn, Geeza Pro, Tahoma, sans-serif" font-size="21" font-weight="500">زیرنویس فارسی تمیز، بدون آپلود و بدون تلمتری.</text>
+  </g>
+  <rect x="290" y="478" width="620" height="7" rx="3.5" fill="#FFFFFF" fill-opacity="0.07"/>
+  <rect x="290" y="478" width="403" height="7" rx="3.5" fill="#38D6C4"/>
+  <text x="290" y="510" fill="#647D92" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="9" font-weight="700" letter-spacing="1.2">TRANSCRIBING · SMALL · INT8 · 68%</text>
+  <text x="910" y="510" fill="#647D92" text-anchor="end" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="9" font-weight="700" letter-spacing="1.2">SRT · VTT · TXT</text>
+
+  <g>
+    <rect x="330" y="571" width="172" height="42" rx="11" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.07"/>
+    <text x="416" y="597" fill="#D4DFE8" text-anchor="middle" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="11" font-weight="600">Real screenshot coming</text>
+    <rect x="514" y="571" width="172" height="42" rx="11" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.07"/>
+    <text x="600" y="597" fill="#D4DFE8" text-anchor="middle" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="11" font-weight="600">Real GIF coming</text>
+    <rect x="698" y="571" width="172" height="42" rx="11" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.07"/>
+    <text x="784" y="597" fill="#D4DFE8" text-anchor="middle" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="11" font-weight="600">Replaced in v1</text>
+  </g>
+
+  <circle cx="574" cy="646" r="4" fill="#38D6C4"/>
+  <circle cx="600" cy="646" r="4" fill="#2B6970"/>
+  <circle cx="626" cy="646" r="4" fill="#204A56"/>
+</svg>

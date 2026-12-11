@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Persian Subtitles Creator mark</title>
+  <desc id="desc">A play button and two subtitle lines inside a speech bubble.</desc>
+  <defs>
+    <linearGradient id="bg" x1="56" y1="24" x2="464" y2="500" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#12263A"/>
+      <stop offset="0.52" stop-color="#0A1624"/>
+      <stop offset="1" stop-color="#07111D"/>
+    </linearGradient>
+    <linearGradient id="card" x1="96" y1="104" x2="414" y2="408" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#20384D"/>
+      <stop offset="1" stop-color="#122536"/>
+    </linearGradient>
+    <linearGradient id="saffron" x1="133" y1="195" x2="216" y2="277" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFD36E"/>
+      <stop offset="1" stop-color="#F0A72F"/>
+    </linearGradient>
+    <filter id="bubbleShadow" x="30" y="62" width="452" height="424" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#000000" flood-opacity="0.32"/>
+    </filter>
+    <filter id="playGlow" x="91" y="156" width="163" height="163" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <clipPath id="round">
+      <rect width="512" height="512" rx="116"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#round)">
+    <rect width="512" height="512" fill="url(#bg)"/>
+    <circle cx="425" cy="75" r="168" fill="#38D6C4" opacity="0.08"/>
+    <circle cx="55" cy="458" r="174" fill="#F5B544" opacity="0.07"/>
+    <path d="M-20 370C84 307 127 348 205 298C287 245 326 181 445 158" stroke="#38D6C4" stroke-opacity="0.08" stroke-width="2"/>
+    <path d="M18 84C105 115 139 75 220 108C312 145 383 213 486 181" stroke="#F5B544" stroke-opacity="0.07" stroke-width="2"/>
+    <rect x="0.75" y="0.75" width="510.5" height="510.5" rx="115.25" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1.5"/>
+  </g>
+
+  <g filter="url(#bubbleShadow)">
+    <path d="M138 94H374C417.63 94 453 129.37 453 173V310C453 353.63 417.63 389 374 389H260L196 438L207 389H138C94.37 389 59 353.63 59 310V173C59 129.37 94.37 94 138 94Z" fill="url(#card)" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="2"/>
+  </g>
+
+  <path d="M144 199L207 235.5L144 272V199Z" fill="#F5B544" opacity="0.35" filter="url(#playGlow)"/>
+  <path d="M139 194C139 186.72 146.92 182.25 153.19 186.01L207.17 219.3C213.17 222.9 213.17 231.6 207.17 235.2L153.19 268.49C146.92 272.25 139 267.78 139 260.5V194Z" fill="url(#saffron)"/>
+  <path d="M152 206.5L191 229.25L152 252V206.5Z" fill="#0A1624" opacity="0.24"/>
+
+  <rect x="238" y="198" width="146" height="20" rx="10" fill="#F7FAFC"/>
+  <rect x="238" y="242" width="112" height="20" rx="10" fill="#38D6C4"/>
+  <rect x="238" y="286" width="132" height="20" rx="10" fill="#F7FAFC" opacity="0.64"/>
+  <circle cx="312" cy="334" r="5" fill="#F5B544"/>
+  <circle cx="330" cy="334" r="5" fill="#F5B544"/>
+  <circle cx="348" cy="334" r="5" fill="#F5B544"/>
+</svg>

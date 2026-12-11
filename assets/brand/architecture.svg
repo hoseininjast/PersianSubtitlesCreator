@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="740" viewBox="0 0 1400 740" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Local-first architecture</title>
+  <desc id="desc">A Vue editor talks to FastAPI on loopback. FFmpeg, faster-whisper, Persian post-processing, and exporters run inside a local-machine boundary.</desc>
+  <defs>
+    <linearGradient id="bg" x1="120" y1="40" x2="1300" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0C1B2A"/>
+      <stop offset="1" stop-color="#06101A"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="240" y2="130" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#172D41"/>
+      <stop offset="1" stop-color="#102233"/>
+    </linearGradient>
+    <filter id="shadow" x="0" y="0" width="300" height="180" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#000000" flood-opacity="0.25"/>
+    </filter>
+    <marker id="arrowMint" width="12" height="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0L12 6L0 12L3 6L0 0Z" fill="#38D6C4"/>
+    </marker>
+    <marker id="arrowMuted" width="12" height="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0L12 6L0 12L3 6L0 0Z" fill="#6F879C"/>
+    </marker>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" stroke="#FFFFFF" stroke-opacity="0.022"/>
+    </pattern>
+  </defs>
+
+  <rect width="1400" height="740" fill="url(#bg)"/>
+  <rect width="1400" height="740" fill="url(#grid)"/>
+  <text x="70" y="74" fill="#F7FAFC" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="28" font-weight="700" letter-spacing="-0.7">Local-first by design</text>
+  <text x="70" y="104" fill="#7890A5" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="13" font-weight="500" letter-spacing="0.4">The network stops at your model download. Media and subtitles never leave this boundary.</text>
+
+  <rect x="48" y="128" width="1304" height="570" rx="32" fill="#38D6C4" fill-opacity="0.025" stroke="#38D6C4" stroke-opacity="0.28" stroke-width="1.5" stroke-dasharray="8 9"/>
+  <rect x="74" y="146" width="244" height="30" rx="15" fill="#38D6C4" fill-opacity="0.09" stroke="#38D6C4" stroke-opacity="0.16"/>
+  <circle cx="92" cy="161" r="4" fill="#38D6C4"/>
+  <text x="105" y="166" fill="#7BE8DC" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="10" font-weight="700" letter-spacing="1.4">LOCAL MACHINE · NEVER UPLOADED</text>
+
+  <g filter="url(#shadow)">
+    <rect x="88" y="202" width="260" height="126" rx="20" fill="url(#card)" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  </g>
+  <rect x="110" y="224" width="42" height="42" rx="11" fill="#38D6C4" fill-opacity="0.11"/>
+  <rect x="120" y="235" width="22" height="14" rx="3" stroke="#38D6C4" stroke-width="2"/>
+  <path d="M120 253H142" stroke="#38D6C4" stroke-width="2" stroke-linecap="round"/>
+  <text x="168" y="243" fill="#F7FAFC" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="15" font-weight="700">Vue editor</text>
+  <text x="168" y="263" fill="#7890A5" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="11">Player · cue editor · export</text>
+  <text x="110" y="302" fill="#5C7489" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="9" font-weight="700" letter-spacing="1.2">LOCALHOST · LOOPBACK ONLY</text>
+
+  <path d="M350 265H402" stroke="#38D6C4" stroke-width="2" marker-end="url(#arrowMint)"/>
+
+  <g filter="url(#shadow)">
+    <rect x="410" y="202" width="260" height="126" rx="20" fill="url(#card)" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  </g>
+  <rect x="432" y="224" width="42" height="42" rx="11" fill="#8D8AFF" fill-opacity="0.12"/>
+  <path d="M444 235H462M444 243H458M444 251H466M444 259H454" stroke="#AAA7FF" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="490" y="243" fill="#F7FAFC" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="15" font-weight="700">FastAPI</text>
+  <text x="490" y="263" fill="#7890A5" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="11">Progress · cancel · edit · export</text>
+  <text x="432" y="302" fill="#5C7489" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="9" font-weight="700" letter-spacing="1.2">127.0.0.1 · NO TELEMETRY</text>
+
+  <path d="M672 265H724" stroke="#6F879C" stroke-width="2" marker-end="url(#arrowMuted)"/>
+
+  <rect x="732" y="202" width="250" height="126" rx="20" fill="url(#card)" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <rect x="754" y="224" width="42" height="42" rx="11" fill="#F5B544" fill-opacity="0.12"/>
+  <ellipse cx="775" cy="239" rx="11" ry="4" stroke="#F5B544" stroke-width="2"/>
+  <path d="M764 239V252C764 254.2 769 256 775 256C781 256 786 254.2 786 252V239M764 245C764 247.2 769 249 775 249C781 249 786 247.2 786 245" stroke="#F5B544" stroke-width="2"/>
+  <text x="812" y="243" fill="#F7FAFC" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="15" font-weight="700">Job manifest</text>
+  <text x="812" y="263" fill="#7890A5" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="11">SQLite · resume a batch</text>
+  <text x="754" y="302" fill="#5C7489" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="9" font-weight="700" letter-spacing="1.2">FILE-LEVEL CHECKPOINTS</text>
+
+  <rect x="1030" y="202" width="280" height="126" rx="20" fill="url(#card)" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <rect x="1052" y="224" width="42" height="42" rx="11" fill="#38D6C4" fill-opacity="0.11"/>
+  <path d="M1065 235L1081 235L1081 256L1065 256Z" stroke="#38D6C4" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M1069 230H1077" stroke="#38D6C4" stroke-width="2" stroke-linecap="round"/>
+  <text x="1110" y="243" fill="#F7FAFC" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="15" font-weight="700">Model store</text>
+  <text x="1110" y="263" fill="#7890A5" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="11">Cache or BYO model folder</text>
+  <text x="1052" y="302" fill="#5C7489" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="9" font-weight="700" letter-spacing="1.2">ONE-TIME EXPLICIT DOWNLOAD</text>
+
+  <path d="M1170 328V365H818V392" stroke="#38D6C4" stroke-width="2" stroke-dasharray="5 5" marker-end="url(#arrowMint)"/>
+
+  <text x="88" y="378" fill="#7890A5" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="10" font-weight="700" letter-spacing="1.5">PROCESSING PIPELINE</text>
+  <path d="M88 388H1312" stroke="#FFFFFF" stroke-opacity="0.06"/>
+
+  <g>
+    <rect x="88" y="424" width="190" height="130" rx="18" fill="url(#card)" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <text x="110" y="457" fill="#F7FAFC" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="14" font-weight="700">Media input</text>
+    <path d="M110 485H138L151 498V525H110V485Z" stroke="#F5B544" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M138 485V498H151" stroke="#F5B544" stroke-width="2" stroke-linejoin="round"/>
+    <text x="110" y="535" fill="#7890A5" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="10">MP4 · MKV · MOV · MP3 · WAV</text>
+  </g>
+
+  <path d="M286 489H329" stroke="#38D6C4" stroke-width="2" marker-end="url(#arrowMint)"/>
+
+  <rect x="338" y="424" width="190" height="130" rx="18" fill="url(#card)" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <text x="360" y="457" fill="#F7FAFC" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="14" font-weight="700">FFmpeg</text>
+  <rect x="360" y="485" width="56" height="32" rx="7" stroke="#38D6C4" stroke-width="2"/>
+  <path d="M371 501L386 493V517L371 509" stroke="#38D6C4" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M391 498H403M391 505H406" stroke="#38D6C4" stroke-width="2" stroke-linecap="round"/>
+  <text x="360" y="535" fill="#7890A5" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="10">Missing install guidance</text>
+
+  <path d="M536 489H579" stroke="#38D6C4" stroke-width="2" marker-end="url(#arrowMint)"/>
+
+  <rect x="588" y="424" width="238" height="130" rx="18" fill="url(#card)" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <rect x="610" y="445" width="44" height="44" rx="12" fill="#38D6C4" fill-opacity="0.11"/>
+  <path d="M621 467L631 461L631 473L621 467Z" fill="#38D6C4"/>
+  <path d="M637 459V475M644 463V471" stroke="#38D6C4" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="670" y="458" fill="#F7FAFC" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="14" font-weight="700">faster-whisper worker</text>
+  <text x="670" y="478" fill="#7890A5" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="10">Isolated subprocess · cancellable</text>
+  <text x="610" y="515" fill="#7BE8DC" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="10" font-weight="700" letter-spacing="1">CPU INT8 · VAD · WORD TIMES</text>
+  <text x="610" y="535" fill="#7890A5" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="10">Tiny → large-v3-turbo → large-v3</text>
+
+  <path d="M834 489H877" stroke="#38D6C4" stroke-width="2" marker-end="url(#arrowMint)"/>
+
+  <rect x="886" y="424" width="206" height="130" rx="18" fill="url(#card)" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <rect x="908" y="445" width="44" height="44" rx="12" fill="#8D8AFF" fill-opacity="0.12"/>
+  <path d="M919 458H941M919 466H936M919 474H938" stroke="#AAA7FF" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="966" y="458" fill="#F7FAFC" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="14" font-weight="700">Persian cleanup</text>
+  <text x="966" y="478" fill="#7890A5" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="10">Standalone module</text>
+  <text x="908" y="515" fill="#A9BACA" font-family="Vazirmatn, Geeza Pro, Tahoma, sans-serif" font-size="11">ي/ك · نیم‌فاصله · تکرار · RTL</text>
+  <text x="908" y="535" fill="#7890A5" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="10">Unit-tested, deterministic</text>
+
+  <path d="M1100 489H1143" stroke="#38D6C4" stroke-width="2" marker-end="url(#arrowMint)"/>
+
+  <rect x="1152" y="424" width="160" height="130" rx="18" fill="url(#card)" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <text x="1174" y="457" fill="#F7FAFC" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="14" font-weight="700">Export</text>
+  <rect x="1174" y="481" width="52" height="34" rx="6" stroke="#F5B544" stroke-width="2"/>
+  <path d="M1184 491H1208M1184 498H1216M1184 505H1203" stroke="#F5B544" stroke-width="2" stroke-linecap="round"/>
+  <text x="1246" y="492" fill="#F7FAFC" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="11" font-weight="700">SRT</text>
+  <text x="1246" y="508" fill="#F7FAFC" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="11" font-weight="700">VTT</text>
+  <text x="1246" y="524" fill="#F7FAFC" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="11" font-weight="700">TXT</text>
+
+  <path d="M863 554V604H1210" stroke="#6F879C" stroke-width="1.5" stroke-dasharray="4 5" marker-end="url(#arrowMuted)"/>
+  <path d="M707 554V614H1210" stroke="#6F879C" stroke-width="1.5" stroke-dasharray="4 5"/>
+  <rect x="1120" y="600" width="210" height="54" rx="14" fill="#0F2030" stroke="#FFFFFF" stroke-opacity="0.07"/>
+  <text x="1142" y="623" fill="#A9BACA" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="10" font-weight="700" letter-spacing="1">EDIT BEFORE EXPORT</text>
+  <text x="1142" y="640" fill="#7890A5" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="10">Text · timing · split cues</text>
+
+  <text x="88" y="650" fill="#5C7489" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="10" font-weight="600" letter-spacing="1.3">ONE PYTHON PACKAGE · ONE LOCAL SERVICE · ZERO CLOUD DEPENDENCY</text>
+</svg>

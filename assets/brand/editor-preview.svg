@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Persian subtitle editor interface concept</title>
+  <desc id="desc">Dark local editor with video preview, waveform timeline, RTL subtitle document, timing fields, and cue list.</desc>
+  <defs>
+    <linearGradient id="bg" x1="60" y1="20" x2="1380" y2="880" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0D1B2A"/>
+      <stop offset="1" stop-color="#060F18"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="74" y1="94" x2="1366" y2="840" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#101F2F"/>
+      <stop offset="1" stop-color="#0A1724"/>
+    </linearGradient>
+    <linearGradient id="video" x1="104" y1="152" x2="922" y2="602" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1B3C54"/>
+      <stop offset="0.55" stop-color="#153146"/>
+      <stop offset="1" stop-color="#0E2334"/>
+    </linearGradient>
+    <linearGradient id="play" x1="468" y1="332" x2="532" y2="397" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFD36E"/>
+      <stop offset="1" stop-color="#F0A72F"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(514 363) rotate(90) scale(300 260)">
+      <stop stop-color="#38D6C4" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#38D6C4" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="34" y="34" width="1372" height="832" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="24" stdDeviation="30" flood-color="#000000" flood-opacity="0.38"/>
+    </filter>
+    <clipPath id="appClip">
+      <rect x="54" y="54" width="1332" height="792" rx="28"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1440" height="900" fill="url(#bg)"/>
+  <circle cx="1270" cy="100" r="300" fill="#38D6C4" opacity="0.035"/>
+  <circle cx="120" cy="820" r="280" fill="#F5B544" opacity="0.025"/>
+
+  <g filter="url(#shadow)">
+    <rect x="54" y="54" width="1332" height="792" rx="28" fill="url(#panel)" stroke="#FFFFFF" stroke-opacity="0.1"/>
+  </g>
+
+  <g clip-path="url(#appClip)">
+    <rect x="54" y="54" width="1332" height="64" fill="#081522"/>
+    <circle cx="86" cy="86" r="5" fill="#F5B544"/>
+    <circle cx="105" cy="86" r="5" fill="#38D6C4"/>
+    <circle cx="124" cy="86" r="5" fill="#8D8AFF"/>
+
+    <rect x="158" y="68" width="36" height="36" rx="10" fill="#173047"/>
+    <path d="M169 77H183C186 77 188 79 188 82V91C188 94 186 96 183 96H178L174 99L175 96H169C166 96 164 94 164 91V82C164 79 166 77 169 77Z" fill="#1E3C54"/>
+    <path d="M169 83L173 85.5L169 88V83Z" fill="#F5B544"/>
+    <rect x="176" y="83" width="9" height="2" rx="1" fill="#F7FAFC"/>
+    <rect x="176" y="87" width="7" height="2" rx="1" fill="#38D6C4"/>
+    <rect x="176" y="91" width="8" height="2" rx="1" fill="#F7FAFC" opacity="0.5"/>
+    <text x="207" y="84" fill="#F7FAFC" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="14" font-weight="700" letter-spacing="0.2">Persian Subtitles Creator</text>
+    <text x="207" y="101" fill="#657E93" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="9" font-weight="600" letter-spacing="1.3">LOCAL PROJECT · LECTURE-12.PSUB</text>
+
+    <rect x="1110" y="71" width="82" height="32" rx="16" fill="#38D6C4" fill-opacity="0.09" stroke="#38D6C4" stroke-opacity="0.16"/>
+    <circle cx="1128" cy="87" r="4" fill="#38D6C4"/>
+    <text x="1140" y="91" fill="#7BE8DC" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="10" font-weight="700">Offline</text>
+    <rect x="1204" y="71" width="78" height="32" rx="9" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.07"/>
+    <text x="1243" y="91" fill="#94A8B9" text-anchor="middle" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="10" font-weight="700">Preview</text>
+    <rect x="1292" y="71" width="78" height="32" rx="9" fill="#F5B544"/>
+    <text x="1331" y="91" fill="#15202A" text-anchor="middle" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="10" font-weight="800">Export</text>
+
+    <text x="84" y="150" fill="#7890A5" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="9" font-weight="700" letter-spacing="1.5">PREVIEW</text>
+    <rect x="84" y="164" width="888" height="500" rx="18" fill="url(#video)" stroke="#FFFFFF" stroke-opacity="0.07"/>
+    <rect x="84" y="164" width="888" height="500" rx="18" fill="url(#glow)"/>
+    <path d="M84 502L231 434L383 496L540 387L723 453L972 326V646C972 655 965 664 955 664H101C91 664 84 655 84 646V502Z" fill="#091825" opacity="0.45"/>
+    <path d="M84 550C221 497 334 592 483 520C624 452 758 532 972 458V646C972 655 965 664 955 664H101C91 664 84 655 84 646V550Z" fill="#38D6C4" opacity="0.055"/>
+    <circle cx="500" cy="365" r="44" fill="url(#play)"/>
+    <path d="M488 346L516 365L488 384V346Z" fill="#07111D" opacity="0.62"/>
+    <rect x="108" y="184" width="244" height="34" rx="10" fill="#07131F" fill-opacity="0.58" stroke="#FFFFFF" stroke-opacity="0.06"/>
+    <circle cx="126" cy="201" r="4" fill="#F5B544"/>
+    <text x="138" y="205" fill="#C9D6E1" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="10" font-weight="600">lecture-12.mp4 · 1920 × 1080</text>
+
+    <rect x="110" y="579" width="804" height="62" rx="13" fill="#06111B" fill-opacity="0.78" stroke="#FFFFFF" stroke-opacity="0.06"/>
+    <g direction="rtl" unicode-bidi="plaintext">
+      <text x="894" y="608" fill="#F7FAFC" text-anchor="end" font-family="Vazirmatn, Geeza Pro, Tahoma, sans-serif" font-size="18" font-weight="500">زیرنویس فقط باید خوانا، کوتاه و هم‌زمان با گفتار باشد.</text>
+      <text x="894" y="629" fill="#B4C3D0" text-anchor="end" font-family="Vazirmatn, Geeza Pro, Tahoma, sans-serif" font-size="15" font-weight="400">در نسخه بعد، ویرایش زمان‌بندی هم کامل می‌شود.</text>
+    </g>
+
+    <text x="84" y="696" fill="#7890A5" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="9" font-weight="700" letter-spacing="1.5">TIMELINE</text>
+    <rect x="84" y="710" width="888" height="102" rx="14" fill="#0A1825" stroke="#FFFFFF" stroke-opacity="0.06"/>
+    <path d="M100 761H956" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <path d="M122 756V766M160 756V766M198 756V766M236 756V766M274 756V766M312 756V766M350 756V766M388 756V766M426 756V766M464 756V766M502 756V766M540 756V766M578 756V766M616 756V766M654 756V766M692 756V766M730 756V766M768 756V766M806 756V766M844 756V766M882 756V766M920 756V766" stroke="#40596E" stroke-width="1"/>
+    <g opacity="0.7">
+      <path d="M108 744V758M112 736V766M116 746V756M120 731V771M124 740V762M128 749V753M132 735V767M136 742V760M140 748V754M144 730V772M148 741V761M152 746V756M156 734V768M160 744V758M164 749V753M168 736V766M172 742V760M176 747V755M180 731V771M184 740V762M188 746V756M192 735V767M196 743V759M200 748V754M204 730V772M208 741V761M212 747V753M216 734V768M220 744V758M224 749V753M228 736V766M232 742V760M236 747V755M240 731V771M244 740V762M248 746V756M252 735V767M256 743V759M260 748V754M264 730V772M268 741V761M272 747V753M276 734V768M280 744V758M284 749V753M288 736V766M292 742V760M296 747V755M300 731V771M304 740V762M308 746V756M312 735V767M316 743V759M320 748V754M324 730V772M328 741V761M332 747V753M336 734V768M340 744V758M344 749V753M348 736V766M352 742V760M356 747V755M360 731V771M364 740V762M368 746V756M372 735V767M376 743V759M380 748V754M384 730V772M388 741V761M392 747V753M396 734V768M400 744V758M404 749V753M408 736V766M412 742V760M416 747V755M420 731V771M424 740V762M428 746V756M432 735V767M436 743V759M440 748V754M444 730V772M448 741V761M452 747V753M456 734V768M460 744V758M464 749V753M468 736V766M472 742V760M476 747V755M480 731V771M484 740V762M488 746V756M492 735V767M496 743V759M500 748V754M504 730V772M508 741V761M512 747V753M516 734V768M520 744V758M524 749V753M528 736V766M532 742V760M536 747V755M540 731V771M544 740V762M548 746V756M552 735V767M556 743V759M560 748V754M564 730V772M568 741V761M572 747V753M576 734V768M580 744V758M584 749V753M588 736V766M592 742V760M596 747V755M600 731V771M604 740V762M608 746V756M612 735V767M616 743V759M620 748V754M624 730V772M628 741V761M632 747V753M636 734V768M640 744V758M644 749V753M648 736V766M652 742V760M656 747V755M660 731V771M664 740V762M668 746V756M672 735V767M676 743V759M680 748V754M684 730V772M688 741V761M692 747V753M696 734V768M700 744V758M704 749V753M708 736V766M712 742V760M716 747V755M720 731V771M724 740V762M728 746V756M732 735V767M736 743V759M740 748V754M744 730V772M748 741V761M752 747V753M756 734V768M760 744V758M764 749V753M768 736V766M772 742V760M776 747V755M780 731V771M784 740V762M788 746V756M792 735V767M796 743V759M800 748V754M804 730V772M808 741V761M812 747V753M816 734V768M820 744V758M824 749V753M828 736V766M832 742V760M836 747V755M840 731V771M844 740V762M848 746V756M852 735V767M856 743V759M860 748V754M864 730V772M868 741V761M872 747V753M876 734V768M880 744V758M884 749V753M888 736V766M892 742V760M896 747V755M900 731V771M904 740V762M908 746V756M912 735V767M916 743V759M920 748V754M924 730V772M928 741V761M932 747V753M936 734V768M940 744V758M944 749V753M948 736V766" stroke="#38D6C4" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <rect x="484" y="716" width="2" height="90" fill="#F5B544"/>
+    <path d="M478 716H492L485 724L478 716Z" fill="#F5B544"/>
+    <text x="500" y="732" fill="#F5B544" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="9" font-weight="700">01:23.480</text>
+    <text x="100" y="802" fill="#5D758A" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="9">00:00</text>
+    <text x="918" y="802" fill="#5D758A" text-anchor="end" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="9">46:52</text>
+
+    <path d="M1006 112V824" stroke="#FFFFFF" stroke-opacity="0.07"/>
+    <text x="1040" y="130" fill="#F7FAFC" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="16" font-weight="700">Cue editor</text>
+    <text x="1040" y="149" fill="#657E93" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="10">Cue 12 of 48 · Persian (RTL)</text>
+    <rect x="1288" y="112" width="70" height="30" rx="8" fill="#FFFFFF" fill-opacity="0.045" stroke="#FFFFFF" stroke-opacity="0.07"/>
+    <text x="1323" y="131" fill="#94A8B9" text-anchor="middle" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="9" font-weight="700">Split</text>
+
+    <rect x="1038" y="170" width="320" height="166" rx="14" fill="#0A1724" stroke="#38D6C4" stroke-opacity="0.22"/>
+    <g direction="rtl" unicode-bidi="plaintext">
+      <text x="1338" y="204" fill="#F7FAFC" text-anchor="end" font-family="Vazirmatn, Geeza Pro, Tahoma, sans-serif" font-size="19" font-weight="500">زیرنویس فقط باید خوانا، کوتاه</text>
+      <text x="1338" y="232" fill="#F7FAFC" text-anchor="end" font-family="Vazirmatn, Geeza Pro, Tahoma, sans-serif" font-size="19" font-weight="500">و هم‌زمان با گفتار باشد.</text>
+    </g>
+    <text x="1058" y="313" fill="#5D758A" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="9" font-weight="600" letter-spacing="1">62 / 84 CHARACTERS</text>
+    <path d="M1290 302H1338" stroke="#38D6C4" stroke-width="2" stroke-linecap="round"/>
+    <path d="M1330 294L1338 302L1330 310" stroke="#38D6C4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <text x="1040" y="374" fill="#7890A5" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="9" font-weight="700" letter-spacing="1.2">START</text>
+    <text x="1198" y="374" fill="#7890A5" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="9" font-weight="700" letter-spacing="1.2">END</text>
+    <rect x="1038" y="386" width="146" height="42" rx="9" fill="#0A1724" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <text x="1111" y="412" fill="#F7FAFC" text-anchor="middle" font-family="Menlo, monospace" font-size="12">01:23.480</text>
+    <rect x="1196" y="386" width="146" height="42" rx="9" fill="#0A1724" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <text x="1269" y="412" fill="#F7FAFC" text-anchor="middle" font-family="Menlo, monospace" font-size="12">01:27.920</text>
+
+    <rect x="1038" y="450" width="320" height="54" rx="10" fill="#F5B544" fill-opacity="0.08" stroke="#F5B544" stroke-opacity="0.18"/>
+    <path d="M1062 466L1074 477L1062 488" stroke="#F5B544" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="1088" y="472" fill="#F7FAFC" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="10" font-weight="700">Persian cleanup applied</text>
+    <text x="1088" y="489" fill="#A5B4C2" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="9">ي/ك · half-space · punctuation · loop guard</text>
+
+    <text x="1040" y="548" fill="#7890A5" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="9" font-weight="700" letter-spacing="1.3">CUES</text>
+    <rect x="1038" y="562" width="320" height="260" rx="12" fill="#091622" stroke="#FFFFFF" stroke-opacity="0.06"/>
+    <rect x="1038" y="562" width="320" height="54" rx="12" fill="#38D6C4" fill-opacity="0.07"/>
+    <text x="1054" y="583" fill="#7BE8DC" font-family="Menlo, monospace" font-size="9" font-weight="700">01:23.480</text>
+    <g direction="rtl" unicode-bidi="plaintext">
+      <text x="1342" y="584" fill="#F7FAFC" text-anchor="end" font-family="Vazirmatn, Geeza Pro, Tahoma, sans-serif" font-size="11">زیرنویس فقط باید خوانا، کوتاه</text>
+      <text x="1342" y="601" fill="#A5B4C2" text-anchor="end" font-family="Vazirmatn, Geeza Pro, Tahoma, sans-serif" font-size="10">و هم‌زمان با گفتار باشد.</text>
+    </g>
+    <text x="1054" y="639" fill="#60798E" font-family="Menlo, monospace" font-size="9">01:28.020</text>
+    <g direction="rtl" unicode-bidi="plaintext">
+      <text x="1342" y="638" fill="#C9D6E1" text-anchor="end" font-family="Vazirmatn, Geeza Pro, Tahoma, sans-serif" font-size="11">ویرایش زمان‌بندی هم در نسخه بعد</text>
+    </g>
+    <text x="1054" y="685" fill="#60798E" font-family="Menlo, monospace" font-size="9">01:32.740</text>
+    <g direction="rtl" unicode-bidi="plaintext">
+      <text x="1342" y="684" fill="#C9D6E1" text-anchor="end" font-family="Vazirmatn, Geeza Pro, Tahoma, sans-serif" font-size="11">کامل می‌شود و خروجی می‌گیریم.</text>
+    </g>
+    <text x="1054" y="731" fill="#60798E" font-family="Menlo, monospace" font-size="9">01:36.260</text>
+    <g direction="rtl" unicode-bidi="plaintext">
+      <text x="1342" y="730" fill="#C9D6E1" text-anchor="end" font-family="Vazirmatn, Geeza Pro, Tahoma, sans-serif" font-size="11">هر جمله فقط دو خط و حداکثر ۴۲ نویسه.</text>
+    </g>
+    <text x="1054" y="777" fill="#60798E" font-family="Menlo, monospace" font-size="9">01:41.080</text>
+    <g direction="rtl" unicode-bidi="plaintext">
+      <text x="1342" y="776" fill="#C9D6E1" text-anchor="end" font-family="Vazirmatn, Geeza Pro, Tahoma, sans-serif" font-size="11">زمان‌بندی کمتر از هفت ثانیه.</text>
+    </g>
+
+    <rect x="84" y="826" width="1274" height="1" fill="#FFFFFF" opacity="0.06"/>
+    <text x="84" y="842" fill="#536C81" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="9" font-weight="600" letter-spacing="1.1">INTERFACE CONCEPT · NOT A PRODUCT SCREENSHOT</text>
+    <text x="1358" y="842" fill="#536C81" text-anchor="end" font-family="Montserrat, Avenir Next, Helvetica Neue, sans-serif" font-size="9">small · int8 · 8 threads</text>
+  </g>
+</svg>
