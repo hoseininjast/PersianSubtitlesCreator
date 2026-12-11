@@ -218,10 +218,10 @@ def command_models(args: argparse.Namespace) -> int:
     )
     print(f"Suggested model: {hardware.suggested_model}")
     print(f"Why: {hardware.suggestion_reason}\n")
-    print(f"{'MODEL':<18}{'DOWNLOAD':<12}{'SPEED':<22}QUALITY")
-    print("-" * 96)
+    print(f"{'MODEL':<20}{'DOWNLOAD':<12}{'SPEED':<40}QUALITY")
+    print("-" * 112)
     for model in model_options():
-        print(f"{model['name']:<18}{model['download']:<12}{model['speed']:<22}{model['quality']}")
+        print(f"{model['name']:<20}{model['download']:<12}{model['speed']:<40}{model['quality']}")
     return 0
 
 
