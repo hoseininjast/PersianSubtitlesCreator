@@ -62,7 +62,7 @@ video / audio  →  FFmpeg  →  faster-whisper  →  Persian cleanup  →  SRT 
 
 ## Requirements
 
-- **Python 3.10–3.12** (3.11 and 3.12 are tested in CI).
+- **Python 3.10+** (3.10, 3.11, and 3.12 are tested in CI).
 - **FFmpeg** on `PATH`. `ffprobe` is recommended and ships with most FFmpeg
   builds.
 - **RAM:** 4 GB is enough for `tiny`/`base`; 8 GB is a practical floor for
