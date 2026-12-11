@@ -20,6 +20,8 @@ models/
 uploads/
 output/
 *.psub
+benchmarks/.cache/
+benchmarks/data/
 
 # IDE
 .idea/
