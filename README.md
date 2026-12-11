@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/hoseinfordev/PersianSubtitlesCreator/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/hoseinfordev/PersianSubtitlesCreator/actions/workflows/ci.yml/badge.svg"></a>
+  <a href="https://github.com/hoseininjast/PersianSubtitlesCreator/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/hoseininjast/PersianSubtitlesCreator/actions/workflows/ci.yml/badge.svg"></a>
   <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/license-MIT-38D6C4?style=flat-square"></a>
   <img alt="Python 3.10+" src="https://img.shields.io/badge/python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white">
   <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-local%20API-009688?style=flat-square&logo=fastapi&logoColor=white">
@@ -89,7 +89,7 @@ and reopen the terminal.
 The package is not published to PyPI yet. Install it from a checkout:
 
 ```bash
-git clone https://github.com/hoseinfordev/PersianSubtitlesCreator.git
+git clone https://github.com/hoseininjast/PersianSubtitlesCreator.git
 cd PersianSubtitlesCreator
 pipx install .
 psub doctor          # checks FFmpeg, RAM, CPU, model cache, disk

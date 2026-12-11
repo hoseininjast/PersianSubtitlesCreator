@@ -62,9 +62,9 @@ dev = [
 psub = "persian_subtitles_creator.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/hoseinfordev/PersianSubtitlesCreator"
-Issues = "https://github.com/hoseinfordev/PersianSubtitlesCreator/issues"
-Repository = "https://github.com/hoseinfordev/PersianSubtitlesCreator"
+Homepage = "https://github.com/hoseininjast/PersianSubtitlesCreator"
+Issues = "https://github.com/hoseininjast/PersianSubtitlesCreator/issues"
+Repository = "https://github.com/hoseininjast/PersianSubtitlesCreator"
 
 [tool.setuptools]
 package-dir = { "" = "src" }
