@@ -89,7 +89,7 @@ jobs:
           assert any(name.endswith("static/index.html") for name in names), names
           assert any("static/assets/" in name and name.endswith(".js") for name in names), names
           PY
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: python-package
           path: dist/*
